@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Panel de Tareas — Curso Docker &amp; Kubernetes</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <main class="container">
+    <header class="hero">
+      <p class="eyebrow">Proyecto del Curso · Docker &amp; Kubernetes</p>
+      <h1>Panel de Tareas</h1>
+      <p id="app-message" class="subtitle">Conectando con la API...</p>
+    </header>
+
+    <!--
+      QUÉ:   Barra de configuración de URL de la API.
+      CÓMO:  Por defecto apunta a http://localhost:8000 (Docker Compose), pero
+             puede cambiarse en vivo a `/api` (Ingress en Clase 14) o a un
+             NodePort (`http://localhost:30080` en Clase 11) sin editar código.
+      POR QUÉ: Permite reutilizar el mismo micro-frontend estático en todas las
+               fases del curso sin reconstruir archivos HTML.
+    -->
+    <section class="card config-bar">
+      <label for="api-url-input">URL de la API</label>
+      <div class="input-row">
+        <input id="api-url-input" type="text" placeholder="http://localhost:8000" />
+        <button id="save-api-url" type="button" class="btn-secondary">Aplicar</button>
+        <button id="refresh-btn" type="button" class="btn-primary">Refrescar Pod</button>
+      </div>
+    </section>
+
+    <!-- Estado de réplica (hostname) y salud (Liveness vs. Readiness) -->
+    <section class="status-grid">
+      <article class="card">
+        <span class="label">Contenedor / Pod activo</span>
+        <strong id="pod-name" class="mono">—</strong>
+        <span id="app-version" class="badge">versión: —</span>
+      </article>
+
+      <article class="card">
+        <span class="label">Liveness (<code>/health/live</code>)</span>
+        <strong id="live-status" class="pill pill-neutral">Verificando...</strong>
+      </article>
+
+      <article class="card">
+        <span class="label">Readiness + BD (<code>/health/ready</code>)</span>
+        <strong id="ready-status" class="pill pill-neutral">Verificando...</strong>
+      </article>
+    </section>
+
+    <!-- Formulario y lista de tareas persistidas en PostgreSQL -->
+    <section class="card">
+      <h2>Tareas persistidas en PostgreSQL</h2>
+      <form id="task-form" class="input-row">
+        <input
+          id="task-title"
+          type="text"
+          placeholder="Ej. Probar volumen persistente en PostgreSQL"
+          required
+          maxlength="200"
+        />
+        <button type="submit" class="btn-primary">Agregar</button>
+      </form>
+
+      <p id="feedback" class="feedback" role="status" aria-live="polite"></p>
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+  </main>
+
+  <script src="./app.js"></script>
+</body>
+</html>
