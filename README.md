@@ -15,6 +15,7 @@ Cada clase sigue un flujo visual y práctico:
 ```text
 docker_y_kubernets/
 ├── README.md        # Esta guía
+├── INSTALACION.md   # Guía paso a paso de instalación (Windows, macOS y Linux)
 ├── temario.md       # Mapa completo de los 4 módulos y 16 clases
 ├── app/             # Aplicación evolutiva (API FastAPI + Micro-Frontend HTML/JS)
 │   ├── api/         # Backend en Python con FastAPI y PostgreSQL
@@ -24,11 +25,11 @@ docker_y_kubernets/
 
 ## Requisitos previos
 
+Antes de la **Clase 1**, sigue la guía completa en **[INSTALACION.md](./INSTALACION.md)** para dejar listo:
+
 - **Docker Desktop** instalado y en ejecución ([guía oficial](https://docs.docker.com/get-started/get-docker/)).
-- Terminal moderna:
-  - **macOS / Linux:** Terminal integrada o iTerm2.
-  - **Windows:** PowerShell o Windows Terminal (evitar Git Bash para sesiones interactivas `exec -it`).
-- Editor de código (VS Code o similar) y **Git** para actualizar el repositorio cada semana con `git pull`.
+- Terminal moderna (**PowerShell / Windows Terminal** en Windows; Terminal nativa en macOS/Linux).
+- **Git** y editor de código (VS Code o similar) para actualizar el repositorio cada semana con `git pull`.
 
 ## Mapa del curso
 
