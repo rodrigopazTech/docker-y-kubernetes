@@ -1,0 +1,20 @@
+# ==============================================================================
+# Configuración del proyecto Python con `uv` (Curso Docker & Kubernetes)
+# ------------------------------------------------------------------------------
+# QUÉ:   Define el proyecto de la API de Tareas y sus dependencias mínimas.
+# CÓMO:  `uv` lee este archivo junto con `uv.lock` para instalar exactamente las
+#        mismas versiones tanto en local (`uv sync`) como dentro de Docker
+#        (`uv sync --locked --no-dev`).
+# POR QUÉ: Reemplaza `pip` + `requirements.txt` por builds reproducibles y mucho
+#          más rápidos (caché nativa + lockfile multiplataforma).
+# ==============================================================================
+[project]
+name = "api-tareas-curso"
+version = "0.1.0"
+description = "API evolutiva en FastAPI + PostgreSQL para el Curso de Docker y Kubernetes"
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "psycopg[binary]>=3.3.10",
+    "uvicorn>=0.56.0",
+]
