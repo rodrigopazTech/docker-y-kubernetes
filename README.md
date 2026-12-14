@@ -31,6 +31,19 @@ Antes de la **Clase 1**, sigue la guía completa en **[INSTALACION.md](./INSTALA
 - Terminal moderna (**PowerShell / Windows Terminal** en Windows; Terminal nativa en macOS/Linux).
 - **Git** y editor de código (VS Code o similar) para actualizar el repositorio cada semana con `git pull`.
 
+## Cómo descargar y actualizar el curso
+
+```bash
+# Clonar el repositorio por primera vez
+git clone <URL_DEL_REPOSITORIO>
+cd docker_y_kubernets
+
+# Cada semana, después de clase, actualiza el material con:
+git pull origin main
+```
+
+*(Si aún no tienes Git, puedes descargarlo desde el botón verde **`<> Code` → `Download ZIP`** en GitHub).*
+
 ## Mapa del curso
 
 Consulta el detalle de módulos, prácticas y referencias oficiales en [temario.md](./temario.md).

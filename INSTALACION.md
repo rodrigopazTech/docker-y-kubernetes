@@ -96,7 +96,37 @@ docker run --rm hello-world
 
 ---
 
-## 4. Solución rápida a los 4 errores más comunes
+## 4. Clonar o descargar el repositorio del curso
+
+### Opción A: Con Git (recomendado)
+
+Abre tu terminal en la carpeta donde guardas tus proyectos y ejecuta:
+
+```bash
+# 1. Clonar el repositorio (rama pública `main`)
+git clone <URL_DEL_REPOSITORIO>
+
+# 2. Entrar a la carpeta del curso
+cd docker_y_kubernets
+```
+
+Al finalizar cada clase semanal, solo ejecuta este comando dentro de la carpeta del curso para recibir el material, los diagramas y los ejercicios nuevos:
+
+```bash
+git pull origin main
+```
+
+### Opción B: Sin Git (descarga rápida en ZIP)
+
+Si todavía no tienes Git instalado para la Clase 1:
+
+1. Abre el enlace del repositorio en tu navegador: `<URL_DEL_REPOSITORIO>`
+2. Haz clic en el botón verde **`<> Code`** → **`Download ZIP`**.
+3. Descomprime la carpeta en tu computadora y ábrela con tu editor o terminal.
+
+---
+
+## 5. Solución rápida a los errores más comunes
 
 | Error | Causa | Cómo resolverlo |
 | --- | --- | --- |
